@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./art/header.svg" width="100%" alt="Mansi Wagh | AI and Data Science">
+<img src="./art/header-dark.svg" width="100%" alt="Mansi Wagh | AI and Data Science">
 
 <br>
 
