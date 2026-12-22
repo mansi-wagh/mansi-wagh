@@ -125,8 +125,25 @@ Python · FastAPI · RAG · ChromaDB
 <img src="https://streak-stats.demolab.com?user=mansi-wagh&hide_border=true&background=F7F5FF&ring=8D83D8&fire=6D9F91&currStreakLabel=7568C7&sideLabels=7568C7&currStreakNum=39415D&sideNums=39415D&dates=6574A6" width="70%" alt="GitHub contribution streak">
 
 <br><br>
+</div>
+<h2 align="center">📊 GitHub Activity</h2>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mansi-wagh&bg_color=F7F5FF&color=39415D&line=8D83D8&point=6D9F91&area=true&hide_border=true" width="98%" alt="GitHub activity graph">
+<div align="center">
+
+<img
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mansi-wagh&bg_color=F7F5FF&color=39415D&line=8D83D8&point=6D9F91&area=true&hide_border=true"
+  width="98%"
+  alt="Mansi's GitHub activity graph"
+/>
+<h2 align="center">🐍 My Contribution Snake</h2>
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/mansi-wagh/mansi-wagh/output/github-contribution-grid-snake.svg"
+    width="100%"
+    alt="Animated GitHub contribution snake"
+  />
+</div>
 
 </div>
 
