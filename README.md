@@ -70,18 +70,6 @@ Python · FastAPI · Ollama · Groq · Gemini · JavaScript
 <tr>
 <td colspan="2" valign="top">
 
-### 📚 AI Document Chatbot
-
-An AI chatbot developed during my project internship. It retrieves relevant information from internal documents to support context-aware question answering.
-
-**Tech stack**
-
-Python · FastAPI · RAG · ChromaDB
-
-</td>
-</tr>
-</table>
-
 ---
 
 ## 🛠️ Tech Stack
@@ -115,8 +103,8 @@ Python · FastAPI · RAG · ChromaDB
 ## 📊 GitHub Analytics
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mansi-wagh&show_icons=true&hide_border=true&bg_color=F7F5FF&title_color=7568C7&icon_color=6D9F91&text_color=39415D&include_all_commits=true" width="48%" alt="GitHub statistics">
+<!-- 
+<img src="https://github-readme-stats.vercel.app/api?username=mansi-wagh&show_icons=true&hide_border=true&bg_color=F7F5FF&title_color=7568C7&icon_color=6D9F91&text_color=39415D&include_all_commits=true" width="48%" alt="GitHub statistics"> -->
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansi-wagh&layout=compact&hide_border=true&bg_color=F7F5FF&title_color=7568C7&text_color=39415D&langs_count=6" width="48%" alt="Most used programming languages">
 
@@ -161,6 +149,15 @@ Python · FastAPI · RAG · ChromaDB
 
 </div>
 
+<h2 align="center">✨ GitHub Profile Summary</h2>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mansi-wagh&theme=default"
+     width="98%"
+     alt="GitHub profile summary">
+
+</div>
 ---
 
 ## 💌 Let's Connect
